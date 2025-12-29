@@ -4,8 +4,10 @@
 When making any technical decisions, architecture choices, or implementation decisions, ALWAYS reference and follow the guidelines in `TECH_STACK.md`. This file contains the approved tech stack and architectural patterns for this project.
 
 ## Key Context Files
+- `README.md` - Project overview, setup instructions, and development guide
 - `SPEC.md` - Product requirements and feature specifications
 - `TECH_STACK.md` - Technology stack, architecture, and technical constraints
+- `Milestone1.MD` - UI/UX flows, screen layouts, and user interaction patterns
 
 ## Tech Stack Adherence
 - Frontend: Use Next.js (App Router) + TypeScript, Tailwind CSS + shadcn/ui
